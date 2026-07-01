@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.user
+x64/
+Win32/
+Debug/
+Release/
+out/
+
+# CMake
+build/
